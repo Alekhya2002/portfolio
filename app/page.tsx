@@ -131,9 +131,14 @@ export default function Home() {
                 <h4>{p.title}</h4>
                 <p>{p.text}</p>
                 <ul className="tags">{p.stack.map((t) => <li key={t}>{t}</li>)}</ul>
-                {p.link && (
-                  <a className="link" href={p.link} target="_blank" rel="noopener noreferrer">View project</a>
-                )}
+                <div className="links">
+                  {p.link && (
+                    <a className="link" href={p.link} target="_blank" rel="noopener noreferrer">View code</a>
+                  )}
+                  {"demo" in p && p.demo && (
+                    <a className="link" href={p.demo} target="_blank" rel="noopener noreferrer">Live demo</a>
+                  )}
+                </div>
               </article>
             ))}
           </div>

@@ -104,7 +104,7 @@ export const projects = [
     tag: "Medical imaging",
     text: "Compared a hybrid of DenseNet201 and ResNet50 with EfficientNet B3 on four class CT data. EfficientNet B3 reached the best result at 94.29 percent test accuracy. This work became a Springer paper.",
     stack: ["PyTorch", "CNNs", "Transfer learning"],
-    link: "",
+    link: "https://github.com/Alekhya2002/Lung-Cancer-Detection-and-Classification",
   },
   {
     title: "LRP Detective",
@@ -119,6 +119,14 @@ export const projects = [
     text: "Fine tuned a Swin Transformer on BDD100K and compared it with Faster R-CNN, YOLOv5, and DETR in day, night, fog, and rain. It reached 46.7 mAP at 0.5 intersection over union.",
     stack: ["Object detection", "BDD100K", "Autonomous driving"],
     link: "",
+  },
+  {
+    title: "Strike Lab",
+    tag: "Quantitative finance",
+    text: "An options analytics workbench that runs entirely in the browser. It prices options, solves implied volatility, builds a volatility surface, and stress tests multi-leg strategies with a Monte Carlo risk engine. 26 tests check the numerics against independent references. I directed the design and checked the math while an AI coding assistant wrote the implementation.",
+    stack: ["React", "TypeScript", "Black-Scholes", "Monte Carlo"],
+    link: "https://github.com/Alekhya2002/strike-lab",
+    demo: "https://alekhya2002.github.io/strike-lab/",
   },
   {
     title: "NHL Statistics Website",
